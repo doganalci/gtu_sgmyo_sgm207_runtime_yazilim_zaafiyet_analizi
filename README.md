@@ -1,25 +1,27 @@
 # GTÜ SGMYO – SGM 207 | Runtime Bug Hunt
-**Güvenli Yazılım Geliştirme – 2026–2027 | Project 02**
+**Güvenli Yazılım Geliştirme – 2026–2027 | Project 02**  
+**15 Aralık 2026, Salı | Öğr. Gör. Doğa NALCI**
 
-SecureBank, çalışma zamanında güvenlik ve yazılım hatalarının deneysel olarak araştırılması için hazırlanmış yerel eğitim simülasyonudur. İki takımda dokuzar öğrenci yarışır. Uygulamada 15 hedef hata vardır; dokuz farklı hatayı dokuz farklı öğrenciyle kanıtlayan ilk takım kazanır.
+SecureBank, çalışma zamanı davranışlarını analiz etmeye yönelik yerel eğitim simülasyonudur. İki takımda dokuzar öğrenci yarışır. Dokuz farklı hatayı dokuz farklı öğrenciyle raporlayıp doğrulatan ilk takım kazanır.
 
 ## Başlangıç
-1. Eğitmenin dağıttığı SGM207_Runtime_Ogrenci.zip paketini indirin. Uygulama paketi depoya eklendiğinde buradan da indirilebilir.
-2. ZIP dosyasını tamamen çıkarın.
-3. İşletim sisteminize uygun BASLAT dosyasını çalıştırın.
-4. Tarayıcıda http://127.0.0.1:8765 adresini açın.
-5. Normal davranışları inceleyin, deney yapın ve bireysel raporunuzu hazırlayın.
+1. Eğitmen tarafından dağıtılan `SGM207_Runtime_Ogrenci.zip` dosyasını tamamen çıkarın.
+2. İşletim sisteminize uygun BASLAT dosyasını çalıştırın.
+3. Tarayıcıda http://127.0.0.1:8765 adresini açın.
+4. [Normal çalışma gereksinimlerini](SecurityRequirements.md) inceleyin.
+5. Deney yapın, gerçek araç çıktılarıyla bireysel rapor hazırlayın.
 
-Python, Go, Flask veya Docker kurulumu gerekmez. Git komutları ve GitHub üzerinden rapor teslimi zorunlu değildir.
+Python, Go, Flask veya Docker kurulumu gerekmez. Git komutları kullanılmayacaktır. Raporlar doğrudan eğitmene teslim edilir.
 
 ## Belgeler
-- [Lab föyü](LAB_FOYU.md)
+- [Bilgilendirme ve lab föyü](LAB_FOYU.md)
 - [Yarışma kuralları](YARISMA_KURALLARI.md)
 - [Kullanım kılavuzu](KULLANIM_KILAVUZU.md)
 - [Yasaklar ve etik kurallar](YASAKLAR.md)
 - [Normal çalışma gereksinimleri](SecurityRequirements.md)
-- [Araç kılavuzu](CHEAT_SHEET.md)
-- [Bireysel hata raporu](FORMLAR/HATA_RAPORU.md)
+- [Analiz araçları](CHEAT_SHEET.md)
+- [Potansiyel zafiyetler rehberi](ZAFIYET_REHBERI.md)
+- [Bireysel rapor şablonu](FORMLAR/HATA_RAPORU.md)
 - [Takım görev dağılımı](FORMLAR/GOREV_DAGILIMI.md)
 
-Yalnız kendi localhost ortamınızda, sentetik verilerle çalışın. Doldurulmuş formları ve kanıtları doğrudan eğitmene teslim edin; ortak depoya yüklemeyin. Kaynak kodu ve çözüm anahtarı yarışma sırasında dağıtılmaz.
+Uygulama ve PDF/Word belgeleri ayrıca eğitmen tarafından dağıtılacaktır. Kaynak kodu ve çözüm anahtarı yarışma süresince paylaşılmaz. Yalnız kendi localhost ortamınızda, sentetik verilerle çalışın.
